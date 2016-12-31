@@ -1,13 +1,8 @@
-# ECS 2.x Single Node Installation
-
-The following instructions will allow you to install ECS 2.x software using a GCE Deployment Manager with a single command.
-
-## Prerequisite -
+# Prerequisite -
 Google Compute Engine Tools, you can download and install it from the following link:
 - **[gcloud Tools Install](https://cloud.google.com/sdk/gcloud/ "gcloud Tool Guide")**
 
 Google Compute Engine Template files that are located in this git repository under ECS-CommunityEdition/ecs-single-node/gce/
-
 
 ## Evnvironment Requirements 
 The following are the base requirements for running ECS 2.x software for a single node install, this will be created as part of the gcloud commands below:
@@ -18,6 +13,9 @@ The following are the base requirements for running ECS 2.x software for a singl
 - **Memory:** Minimum of 50 GB RAM (64 GB recommended)
 - **Disks:** An un-partitioned/Raw disk with at least 100 GB of Storage per disk per host. Multiple disks can be attached on each ECS Node to increase capacity and performance. Each disk need to be un-partitioned before running the installation scripts.
 
+# ECS 2.x Single Node Installation
+
+The following instructions will allow you to install ECS 2.x software using a GCE Deployment Manager with a single command.
 
 ## Deploy ECS Single Node Install
 
@@ -43,22 +41,6 @@ After the installation has completed the script will attempt to login using curl
 # ECS SW 2.x Multi-Node Deployment
 
 The following instructions will allow you to install ECS 2.x software using a GCE Deployment Manager, using a simple template file.
-
-## Prerequisite -
-1. Google Compute Engine Tools, you can download and install it from the following link: **[gcloud Tools Install](https://cloud.google.com/sdk/gcloud/ "gcloud Tool Guide")**
-
-2. Google Compute Engine Template files that are located in this git repository under ECS-CommunityEdition/ecs-multi-node/gce/
-
-
-## Evnvironment Requirements 
-The following are the base requirements for running ECS 2.2 software for a mutli node install, this will be created as part of the gcloud commands below:
-
-
-- **Operative system:** CentOS 7.1
-- **CPU/Cores:** 4 Cores
-- **Memory:** Minimum of 50 GB RAM (64 GB recommended)
-- **Disks:** An un-partitioned/Raw disk with at least 100 GB of Storage per disk per host. Multiple disks can be attached on each ECS Node to increase capacity and performance. Each disk need to be un-partitioned before running the installation scripts.
-
 
 ## Deploy ECS Multi Node Install
 
@@ -112,5 +94,4 @@ In order to monitor the installation process, you need to get a serial port dump
 Now once you are done, you can cleaup instance, disk and networks created (note the disk will be automatically deleted once the instance is deleted)
 
     gcloud deployment-manager deployments delete ecs-deployment
-
 
