@@ -1,3 +1,7 @@
+### Peparation
+* [Port Requirements](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Port-Requirements)
+* [Creating Multiple VDCs](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Multiple-VDC's)
+
 ### Installation
 * [Google Compute](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Google-Compute-Deployment)
 * [Single Node Vagrant](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Single-Node-Vagrant-Deployment)
