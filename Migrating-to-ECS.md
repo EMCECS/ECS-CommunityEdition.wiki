@@ -1,0 +1,1 @@
+For situations where data needs to be moved to ECS from another storage solution, there exists a great tool called ecs-sync. Check it out [here](https://github.com/EMCECS/ecs-sync).
