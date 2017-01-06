@@ -11,6 +11,9 @@
 * [Multi-Node Docker](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Multi-Node-Docker-Configuration-Instructions)
 * [Multi-Node Puppet](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Multi-Node-Puppet-Configuration-Instructions)
 
+### Migrating to ECS
+* [ecs-sync](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Migrating-to-ECS)
+
 ### Using the UI
 * [The Web UI](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Web-UI)
 * [UI Automation](https://github.com/EMCECS/ECS-CommunityEdition/wiki/UI-Automation)
