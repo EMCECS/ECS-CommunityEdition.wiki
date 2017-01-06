@@ -1,3 +1,6 @@
+### ECS Community Edition
+[Home](https://github.com/EMCECS/ECS-CommunityEdition/wiki)
+
 ### Peparation
 * [Port Requirements](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Port-Requirements)
 * [Creating Multiple VDCs](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Multiple-VDC's)
@@ -12,3 +15,6 @@
 ### Using the UI
 * [The Web UI](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Web-UI)
 * [UI Automation](https://github.com/EMCECS/ECS-CommunityEdition/wiki/UI-Automation)
+
+### Troubleshooting
+* [Troubleshooting](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Troubleshooting)
