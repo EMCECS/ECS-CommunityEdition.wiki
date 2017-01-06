@@ -1,5 +1,5 @@
 ### ECS Community Edition
-[Home](https://github.com/EMCECS/ECS-CommunityEdition/wiki)
+* [Home](https://github.com/EMCECS/ECS-CommunityEdition/wiki)
 
 ### Peparation
 * [Port Requirements](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Port-Requirements)
