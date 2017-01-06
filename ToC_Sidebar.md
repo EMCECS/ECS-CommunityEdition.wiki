@@ -2,7 +2,6 @@
 * [Home](https://github.com/EMCECS/ECS-CommunityEdition/wiki)
 
 ### Peparation
-* [Port Requirements](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Port-Requirements)
 * [Creating Multiple VDCs](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Multiple-VDC's)
 
 ### Installation
@@ -17,4 +16,6 @@
 * [UI Automation](https://github.com/EMCECS/ECS-CommunityEdition/wiki/UI-Automation)
 
 ### Troubleshooting
-* [Troubleshooting](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Troubleshooting)
+* [Port Requirements](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Port-Requirements)
+* [Troubleshooting Tips](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Troubleshooting)
+
