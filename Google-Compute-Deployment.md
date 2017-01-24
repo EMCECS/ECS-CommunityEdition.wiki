@@ -38,7 +38,7 @@ gcloud deployment-manager deployments create ecs-deployment --config ./ecs_singl
 
 After the installation has completed the script will attempt to login using curl, this may take from 10 - 15 minutes.
 
-# ECS SW 2.x Multi-Node Deployment
+# ECS SW 3.x Multi-Node Deployment
 
 The following instructions will allow you to install ECS 2.x software using a GCE Deployment Manager, using a simple template file.
 
