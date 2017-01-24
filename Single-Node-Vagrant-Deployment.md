@@ -1,4 +1,4 @@
-# ECS SW 2.x Single Node Vagrant Deployment
+# ECS SW 3.x Single Node Vagrant Deployment
 
 **Table of Contents**
 
