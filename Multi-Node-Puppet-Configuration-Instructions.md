@@ -1,4 +1,4 @@
-# ECS Software 2.x - Multi-Node Puppet Configuration Instructions
+# ECS Software 3.x - Multi-Node Puppet Configuration Instructions
 
 
 **Table of Contents**
