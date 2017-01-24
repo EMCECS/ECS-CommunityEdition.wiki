@@ -1,4 +1,4 @@
-# ECS Software 2.x - Troubleshooting Tips
+# ECS Software 3.x - Troubleshooting Tips
 
 
 ## Troubleshooting Tips
