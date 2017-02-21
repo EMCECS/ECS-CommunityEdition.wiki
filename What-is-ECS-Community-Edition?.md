@@ -5,4 +5,11 @@ ECS Community Edition is a free version of EMC's celebrated Elastic Cloud Storag
 As noted with the included license, ECS Community cannot be used in production environments and is intended to be used for trial and proof of concept purposes only. This software is still owned and protected by EMC.
 
 ##Feature differences
-The Community Edition also ships with some feature differences. The most notable feature difference is the lack of encryption. ***ECS Community Edition does NOT support enctryption***
+It it important to note that ECS-Community Edition is ***not*** the same as ECS software and as such lacks some features that are integral to the actual ECS software.
+
+* **ECS Community Edition does NOT support enctryption**
+* **ECS Community Edition does not include ECS' system management, or "fabric", layer**
+
+##Notice
+Because of these differences in, ECS Community Edition is absolutely **not** qualified for testing failure scenarios. Failure scenarios can only be adequately mimicked on the full version of ECS Software.
+
