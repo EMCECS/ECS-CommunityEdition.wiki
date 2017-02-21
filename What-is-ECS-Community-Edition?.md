@@ -1,5 +1,5 @@
 #What is ECS Community Edition? 
-ECS Community Edition is a free version of EMC's celebrated Elastic Cloud Storage software. Of course, this means there are some limitations to the use of the software, so the question arises; how is the Community Edition of ECS different from the production version?
+ECS Community Edition is a free, reduced footpring, version of EMC's celebrated Elastic Cloud Storage software. Of course, this means there are some limitations to the use of the software, so the question arises; how is the Community Edition of ECS different from the production version?
 
 ##License difference
 As noted with the included license, ECS Community cannot be used in production environments and is intended to be used for trial and proof of concept purposes only. This software is still owned and protected by EMC.
