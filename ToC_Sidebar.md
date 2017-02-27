@@ -20,6 +20,7 @@
 
 ### Troubleshooting
 * [Port Requirements](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Port-Requirements)
+* [NFS](https://github.com/EMCECS/ECS-CommunityEdition/wiki/NFS)
 * [IBM Tivoli Monitoring (K10agent)](https://github.com/EMCECS/ECS-CommunityEdition/wiki/IBM-Tivoli-Monitoring)
 * [No Internet Installation](https://github.com/EMCECS/ECS-CommunityEdition/wiki/No-Internet)
 * [Troubleshooting Tips](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Troubleshooting)
