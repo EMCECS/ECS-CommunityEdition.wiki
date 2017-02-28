@@ -14,6 +14,7 @@
 ### Using the UI
 * [The Web UI](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Web-UI)
 * [UI Automation](https://github.com/EMCECS/ECS-CommunityEdition/wiki/UI-Automation)
+* [UI Notes](https://github.com/EMCECS/ECS-CommunityEdition/wiki/UI-Notes)
 
 ### Migrating to ECS
 * [ecs-sync](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Migrating-to-ECS)
