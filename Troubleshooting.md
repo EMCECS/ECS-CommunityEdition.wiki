@@ -55,6 +55,16 @@ Ensure that the Docker container restores itself on boot by executing the follow
 `systemctl enable docker.service`
 `echo "docker start <container-id>" >>/etc/rc.local`
 
+### ECS Docker Container Will not Restart
+This is a known [issue](https://github.com/EMCECS/ECS-CommunityEdition/issues/147) that has been patched in release 3.0.0.1. The issue can be resolved by doing the following:
+
+* Update /etc/sysconfig/selinux set `SELINUX=permissive`. Default is now enforcing.
+* Update /etc/sysconfig/docker set `OPTIONS='--log-driver=journald'` instead of `OPTIONS='--selinux-enabled --log-driver=journald'`
+* Run `chmod +x /etc/rc.d/rc.local`
+* Reboot
+
+Or by downloading the latest version of ECS Community Edition
+
 ### ECS web portal will not start
 
 The portal service will listen on ports 443 and 4443; check to make sure no other services (such as virtual hosts or additional instances of ECSCE) are not attempting to utilize these same ports. 
