@@ -38,4 +38,4 @@ The same command, `rpcinfo-p`, can be run in the Docker container, which should 
     100021    4   udp  10000  nlockmgr
 ```
 
-NFS will now function correctly. 
+NFS should now function correctly. 
