@@ -5,7 +5,7 @@
 * [Creating Multiple VDCs](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Multiple-VDC's)
 
 ### Installation
-
+* [Installation}(https://github.com/EMCECS/ECS-CommunityEdition/wiki/Installation)
 
 ### Using the UI
 * [The Web UI](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Web-UI)
