@@ -10,7 +10,7 @@ As noted with the included license, ECS Community cannot be used in production e
 ## Feature differences
 It it important to note that ECS-Community Edition is ***not*** the same as ECS software and as such lacks some features that are integral to the actual ECS software.
 
-* **ECS Community Edition does NOT support enctryption**
+* **ECS Community Edition does NOT support encryption**
 * **ECS Community Edition does not include ECS' system management, or "fabric", layer**
 
 ## Notice
