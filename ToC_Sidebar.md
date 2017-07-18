@@ -2,7 +2,7 @@
 * [Home](https://github.com/EMCECS/ECS-CommunityEdition/wiki)
 
 ### Peparation
-* [Creating Multiple VDCs](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Multiple-VDC's)
+* [Environment](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Multiple-VDC's)
 
 ### Installation
 * [Installation](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Installation)
