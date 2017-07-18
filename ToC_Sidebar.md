@@ -1,9 +1,6 @@
 ### ECS Community Edition
 * [Home](https://github.com/EMCECS/ECS-CommunityEdition/wiki)
 
-### Peparation
-* [Environment](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Multiple-VDC's)
-
 ### Installation
 * [Installation](https://github.com/EMCECS/ECS-CommunityEdition/wiki/Installation)
 
