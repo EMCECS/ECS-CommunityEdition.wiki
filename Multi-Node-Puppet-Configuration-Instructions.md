@@ -18,7 +18,7 @@
 
 ## Introduction
 
-EMC's Elastic Cloud Storage (ECS) 2.x Software Puppet **Multiple node** deployment is intended to be used by developers and Ops Who are familiar with Puppet Enterprise as configuration management system.
+EMC's ECS 2.x Software Puppet **Multiple node** deployment is intended to be used by developers and Ops Who are familiar with Puppet Enterprise as configuration management system.
 
 
 ## Global Requirements
